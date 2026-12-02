@@ -1,0 +1,16 @@
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 70px)}
+body{margin:0;font-family:var(--f-body);font-size:var(--fs-base);line-height:1.7;color:var(--c-text);background:var(--c-ink);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,ol,figure,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+img,svg,iframe{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--c-gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{overflow-wrap:break-word;padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+body:has(.nav-toggle:checked){overflow:hidden}
+video,canvas,table{max-width:100%}
+input,select,textarea{font-size:max(16px,1em)} /* stops iOS zoom-on-focus */
+a,button,label{-webkit-tap-highlight-color:transparent}

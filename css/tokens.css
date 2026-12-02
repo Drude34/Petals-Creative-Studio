@@ -1,0 +1,18 @@
+:root{
+  --c-ink:#121012; --c-charcoal:#1a1719; --c-slate:#242024; --c-line:rgba(244,239,232,.14);
+  --c-burgundy:#7a1f2e; --c-burgundy-deep:#5a1521; --c-burgundy-soft:#c4566a;
+  --c-gold:#c8aa6e; --c-gold-deep:#8a6d2f;
+  --c-ivory:#f4efe8; --c-paper:#faf7f2; --c-text:#ece6dd; --c-muted:#b9b0a5; --c-text-dark:#231d20; --c-muted-dark:#5d5359;
+  --f-display:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --f-body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --fs-xs:.8125rem; --fs-sm:.9375rem; --fs-base:1.0625rem;
+  --fs-lg:clamp(1.15rem,1.05rem + .5vw,1.4rem);
+  --fs-h3:clamp(1.4rem,1.2rem + 1vw,2rem);
+  --fs-h2:clamp(2rem,1.4rem + 3vw,3.6rem);
+  --fs-h1:clamp(2.45rem,1.5rem + 6vw,6.6rem);
+  --sp-1:.5rem; --sp-2:1rem; --sp-3:1.5rem; --sp-4:2.5rem; --sp-5:4rem; --sp-6:clamp(4.5rem,3rem + 7vw,9rem);
+  --wrap:1240px; --gutter:clamp(1.25rem,4vw,3rem); --header-h:76px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+@media (min-width:1600px){:root{--wrap:1400px}}
+@media (max-width:480px){:root{--sp-5:2.75rem;--header-h:68px}}
